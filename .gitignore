@@ -1,0 +1,23 @@
+# Local env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+id_rsa
+id_ed25519
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dependencies / build
+node_modules/
+__pycache__/
+.venv/
+venv/
+dist/
+build/
+out/
+*.log
